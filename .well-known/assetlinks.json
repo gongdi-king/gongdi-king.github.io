@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.gongdi_king.gongdi",
+        "sha256_cert_fingerprints": ["3F:E9:B0:93:B8:EA:AA:D6:8F:E0:E1:D7:59:BD:B5:DE:73:74:FC:91:E3:D3:96:68:B1:EB:23:BE:0D:C4:4E:15"]
+      }
+    }]
